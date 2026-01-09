@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Personal Trainer | Transforme seu Corpo</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal Trainer especializado em emagrecimento, hipertrofia e qualidade de vida. Treinos personalizados com resultados reais.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+  integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+  crossorigin="anonymous"
+  referrerpolicy="no-referrer"
+/>
+
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+    body { background: #0f172a; color: #e5e7eb; }
+
+    header {
+      min-height: 100vh;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: center;
+      padding: 0 10%;
+      gap: 40px;
+      background: linear-gradient(120deg, #020617, #0f172a);
+    }
+
+    header h1 {
+      font-size: 3.2rem;
+      line-height: 1.2;
+    }
+
+    header h1 span { color: #22c55e; }
+
+    header p {
+      margin: 25px 0;
+      font-size: 1.1rem;
+      color: #9ca3af;
+    }
+
+    .btn {
+      padding: 16px 34px;
+      border: none;
+      background: #22c55e;
+      color: #020617;
+      font-weight: 600;
+      font-size: 1rem;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .btn:hover { background: #16a34a; }
+
+    header img {
+      width: 100%;
+      max-width: 450px;
+      justify-self: center;
+    }
+
+    section {
+      padding: 90px 10%;
+    }
+
+    section h2 {
+      text-align: center;
+      font-size: 2.4rem;
+      margin-bottom: 50px;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 30px;
+    }
+
+    .card {
+      background: #020617;
+      padding: 35px;
+      border-radius: 18px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.35);
+      transition: 0.3s;
+    }
+
+    .card:hover { transform: translateY(-8px); }
+
+    .card h3 {
+      color: #22c55e;
+      margin-bottom: 15px;
+    }
+
+    .card p {
+      color: #9ca3af;
+      line-height: 1.6;
+    }
+
+    .numbers {
+      background: #020617;
+      padding: 80px 10%;
+    }
+
+    .numbers .cards h3 {
+      font-size: 2.4rem;
+      color: #22c55e;
+    }
+
+    .cta {
+      background: linear-gradient(120deg, #22c55e, #16a34a);
+      color: #020617;
+      text-align: center;
+      padding: 90px 10%;
+    }
+
+    .cta h2 {
+      font-size: 2.6rem;
+      margin-bottom: 20px;
+    }
+
+    .cta p {
+      font-size: 1.15rem;
+      margin-bottom: 35px;
+    }
+
+    footer {
+      background: #020617;
+      text-align: center;
+      padding: 40px 10%;
+      color: #6b7280;
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 900px) {
+      header {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+
+      header img {
+        margin-top: 40px;
+      }
+    }
+    @media (max-width: 500px) {
+
+  header {
+    min-height: auto;
+    grid-template-columns: 1fr;
+    padding: 60px 6%;
+    text-align: center;
+  }
+
+  header h1 {
+    font-size: 2rem;
+    line-height: 1.3;
+  }
+
+  header p {
+    font-size: 0.95rem;
+  }
+
+  header img {
+    max-width: 280px;
+    margin-top: 30px;
+  }
+
+  .btn {
+    width: 100%;
+    padding: 16px;
+    font-size: 1rem;
+  }
+
+  section {
+    padding: 60px 6%;
+  }
+
+  section h2 {
+    font-size: 1.8rem;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  .card {
+    padding: 25px;
+  }
+
+  .cta {
+    padding: 70px 6%;
+  }
+
+  .cta h2 {
+    font-size: 2rem;
+  }
+
+  .cta p {
+    font-size: 1rem;
+  }
+
+  footer {
+    padding: 30px 6%;
+    font-size: 0.85rem;
+  }
+
+}
+
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div>
+    <h1>Transforme seu corpo <span>com acompanhamento profissional</span></h1>
+    <p>
+      Treinos personalizados para emagrecimento, hipertrofia e qualidade de vida.
+      Resultados reais com acompanhamento próximo e individual.
+    </p>
+    <a href="#agendamento"><button class="btn">Agendar Avaliação Gratuita</button></a>
+  </div>
+
+  <img src="ChatGPT Image 8 de jan. de 2026, 17_32_16.png" alt="Personal Trainer">
+</header>
+
+<section>
+  <h2>Serviços</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>Treino Personalizado</h3>
+      <p>Planos criados exclusivamente para seu objetivo, rotina e nível físico.</p>
+    </div>
+
+    <div class="card">
+      <h3>Emagrecimento</h3>
+      <p>Estratégias eficientes para queima de gordura e mudança de hábitos.</p>
+    </div>
+
+    <div class="card">
+      <h3>Hipertrofia</h3>
+      <p>Treinos focados em ganho de massa muscular e definição corporal.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Resultados de Alunos</h2>
+  <div class="cards">
+    <div class="card">
+      <p>"Perdi 12kg em 4 meses com acompanhamento total."</p>
+      <strong>— Carlos, 34 anos</strong>
+    </div>
+
+    <div class="card">
+      <p>"Treinos objetivos, sem enrolação e com resultados visíveis."</p>
+      <strong>— Mariana, 27 anos</strong>
+    </div>
+
+    <div class="card">
+      <p>"Melhorei força, postura e minha autoestima."</p>
+      <strong>— João, 41 anos</strong>
+    </div>
+  </div>
+</section>
+
+<section class="numbers">
+  <div class="cards">
+    <div class="card">
+      <h3>+200</h3>
+      <p>Alunos atendidos</p>
+    </div>
+
+    <div class="card">
+      <h3>+5 anos</h3>
+      <p>Experiência profissional</p>
+    </div>
+
+    <div class="card">
+      <h3>100%</h3>
+      <p>Treinos personalizados</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Área de Atendimento</h2>
+  <div class="cards">
+    <div class="card">
+      <p>📍 Atendimento presencial e online</p>
+      <p>🏋️ Academias, condomínios ou em casa</p>
+      <p>💻 Treinos online para todo o Brasil</p>
+    </div>
+  </div>
+</section>
+
+<div class="cta" id="agendamento">
+  <h2>Pronto para mudar seu estilo de vida?</h2>
+  <p>
+    Agende agora sua avaliação física e comece sua transformação hoje mesmo.
+  </p>
+  <button class="btn" id="btnwhats">Falar no WhatsApp <i class="fa-brands fa-whatsapp"></i></button>
+</div>
+
+<footer>
+  <p>© 2026 Personal Trainer — Todos os direitos reservados</p>
+  <p>Site desenvolvido para portfólio profissional</p>
+</footer>
+<script>
+  const btnwhats = document.getElementById("btnwhats")
+  btnwhats.addEventListener("click", ()=>{
+    const msg = `Eu quero um site com este!`
+    const numero = "5527997230221"
+    const link = `https://api.whatsapp.com/send?phone=${numero}&text=${msg}`;
+    window.open(link, "_blank");
+    popupFinalizar.style.display = "none";
+  })
+</script>
+</body>
+</html>
